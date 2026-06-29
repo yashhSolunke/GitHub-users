@@ -1,0 +1,44 @@
+body{
+    background-color: rgb(29, 228, 228);
+}
+h1{
+    text-align: center;
+    color: white;
+}
+.card{
+    background-color: rgb(31, 126, 234);
+    width: 250px;
+    height: 320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 1rem;
+    box-shadow: 16px 14px 8px 0px rgba(0, 0, 0, 0.28);
+    margin: 1rem;
+    border-radius: 8px;
+}
+.profile-image{
+    border-radius: 50%;
+    height: 40%;
+    width: 40%;
+}
+.profile-btn{
+    background-color: white;
+    padding: 0.7rem;
+    border-radius: 4px;
+    text-decoration: none;
+    outline: none;
+    
+}
+.profile-btn:hover{
+    background-color: green;
+    transition: 1s;
+    color: white;
+
+}
+.cardContainer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
